@@ -1,3 +1,5 @@
+<script src="https://disfora.com/public/disfora.js" async></script>
+
 # Hello Interwebz!
 wow, this is the start of something.
 
@@ -28,3 +30,5 @@ I’m an engineering student starting at the University of Michigan, and anythin
 ## Bye
 
 Yeah that’s pretty much it. Have a great rest of the day, and I’ll see you later this month. Good Bye!
+
+<div id="disfora-widget"></div>
