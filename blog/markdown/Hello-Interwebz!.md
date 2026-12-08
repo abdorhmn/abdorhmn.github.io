@@ -28,5 +28,3 @@ I’m an engineering student starting at the University of Michigan, and anythin
 ## Bye
 
 Yeah that’s pretty much it. Have a great rest of the day, and I’ll see you later this month. Good Bye!
-
-<div data-disfora-comments></div>
