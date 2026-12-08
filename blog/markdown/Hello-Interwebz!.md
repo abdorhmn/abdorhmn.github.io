@@ -1,5 +1,3 @@
-<script src="https://disfora.com/public/disfora.js" async></script>
-
 # Hello Interwebz!
 wow, this is the start of something.
 
